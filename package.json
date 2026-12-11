@@ -48,7 +48,7 @@
     "undici": "^7.0.0"
   },
   "devDependencies": {
-    "@types/mysql": "2.15.27",
+    "@types/mysql": "2.15.28",
     "@types/node": "24.12.4",
     "@types/pg": "8.16.0",
     "ava": "6.4.1",
